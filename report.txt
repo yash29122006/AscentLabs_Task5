@@ -1,0 +1,37 @@
+
+                    STUDENT REPORT CARD
+NAME                 MARKS        MAX MARKS    PERCENTAGE   GRADE   
+-------------------------------------------------------------------
+Yash                 92.00        100.00       92.00      % A+      
+Ayush                85.00        100.00       85.00      % A       
+Aman                 76.00        100.00       76.00      % B       
+Himanshu             65.00        100.00       65.00      % C       
+Rahul                48.00        100.00       48.00      % F       
+Priya                95.00        100.00       95.00      % A+      
+Rohan                88.00        100.00       88.00      % A       
+Sneha                72.00        100.00       72.00      % B       
+Karan                55.00        100.00       55.00      % D       
+Neha                 39.00        100.00       39.00      % F       
+Aditya               91.00        100.00       91.00      % A+      
+Anjali               83.00        100.00       83.00      % A       
+Vishal               68.00        100.00       68.00      % C       
+Pooja                78.00        100.00       78.00      % B       
+Sahil                45.00        100.00       45.00      % F       
+
+
+         CLASS SUMMARY
+Total Students : 15
+Class Average  : 72.00%
+Passed Students: 12
+Failed Students: 3
+Topper         : Priya (95.00%)
+
+         GRADE SUMMARY
+Grade A+  : 3 students
+Grade A   : 3 students
+Grade B   : 3 students
+Grade C   : 2 students
+Grade D   : 1 students
+Grade F   : 3 students
+
+Processed Records: 15

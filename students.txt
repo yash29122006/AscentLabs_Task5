@@ -1,0 +1,15 @@
+Yash, 92, 100
+Ayush, 85, 100
+Aman, 76, 100
+Himanshu, 65, 100
+Rahul, 48, 100
+Priya, 95, 100
+Rohan, 88, 100
+Sneha, 72, 100
+Karan, 55, 100
+Neha, 39, 100
+Aditya, 91, 100
+Anjali, 83, 100
+Vishal, 68, 100
+Pooja, 78, 100
+Sahil, 45, 100
